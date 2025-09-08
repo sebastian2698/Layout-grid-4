@@ -1,0 +1,30 @@
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.box {
+  padding: 20px;
+  text-align: center;
+}
+
+.large {
+  grid-column: span 2;
+}
+
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .large {
+    grid-column: span 1;
+  }
+}
